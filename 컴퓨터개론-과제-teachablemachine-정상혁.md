@@ -34,3 +34,17 @@
 # 학습되지 않은 사진 
 <img width="326" height="405" alt="image" src="https://github.com/user-attachments/assets/b7dda273-103d-48a4-97c0-a95846af605f" />
 
+# 4. 웹페이지 배포 
+
+학습된 모델을 웹페이지에 적용하여 배포하였습니다.
+
+```c
+tm-my-image-model/
+ ├── index.html
+ └── my_model 
+     ├── metadata.json
+     ├── model.json
+     └── weights.bin
+```
+# 5. 배운점 
+ai에게 특정 사물이나 성별을 학습 시키고 즉각적이고 간단하게 결과를 볼 수 있다는 것이 굉장히 흥미로웠습니다 
