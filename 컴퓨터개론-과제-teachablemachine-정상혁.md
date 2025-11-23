@@ -40,6 +40,7 @@
 자신이 만들어낸 결과물을 세상에 공개하는 행위
 
 학습된 모델을 웹페이지에 적용하여 배포하였습니다.
+
 https://computers-oasis.netlify.app/ 
 
 ```c
