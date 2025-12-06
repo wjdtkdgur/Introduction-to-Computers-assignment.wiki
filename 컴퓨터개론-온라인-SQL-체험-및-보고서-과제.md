@@ -3,6 +3,7 @@
 ## mysql_test_a, mysql_test_b
 ## MySQL 선택화면 
 <img width="346" height="58" alt="KakaoTalk_20251204_104627935_04" src="https://github.com/user-attachments/assets/3a84a9b0-e464-47a6-9458-8c43c4c4659d" />
+
 -----------------------
 
 # A-1
